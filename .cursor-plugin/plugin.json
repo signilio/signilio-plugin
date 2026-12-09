@@ -1,0 +1,11 @@
+{
+  "name": "signilio",
+  "description": "Work your Signilio business texting inbox from chat: read and reply to conversations, flag them and hand them to a teammate.",
+  "version": "1.0.0",
+  "author": { "name": "Signilio LLC", "email": "admin@signilio.com" },
+  "homepage": "https://www.signilio.com",
+  "repository": "https://github.com/signilio/signilio-plugin",
+  "license": "MIT",
+  "keywords": ["sms", "texting", "inbox", "sales", "messaging"],
+  "logo": "assets/logo.png"
+}
